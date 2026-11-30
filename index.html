@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devbazaar — developer bazarı</title>
+<meta name="description" content="Developerlər hazır sayt, mobil tətbiq və kompüter proqramlarını paylaşır. Müştərilər iş tapır, sifariş yerləşdirir və developerlə birbaşa yazışır.">
+<meta name="theme-color" content="#2232EE">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Devbazaar">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <aside class="side">
+    <h1>Devbazaar</h1>
+    <p>Developerlər hazır sayt, mobil tətbiq və kompüter proqramlarını elan kimi paylaşır, müştəri sifarişlərinə təklif göndərir.</p>
+    <p>Müştərilər hazır işi tapır və ya sifariş yerləşdirir, developerlə birbaşa yazışır, iş bitəndə rəy yazır.</p>
+    <p>Telefonda aç və brauzer menyusundan «Ana ekrana əlavə et» seç: Devbazaar tətbiq kimi açılacaq.</p>
+  </aside>
+  <div class="phone" id="phone">
+    <main class="view" id="view"></main>
+    <div class="dock" id="dock"></div>
+    <nav class="tabs" id="tabs" aria-label="Əsas menyu"></nav>
+    <div class="sheet" id="sheet"></div>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="fx-l" id="fx"></div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
